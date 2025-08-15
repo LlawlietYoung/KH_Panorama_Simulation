@@ -1,0 +1,29 @@
+ManifestFileVersion: 0
+CRC: 715201059
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: uihomepanel_prefab
+      Dependencies: {}
+    Info_1:
+      Name: uimenupanel_prefab
+      Dependencies: {}
+    Info_2:
+      Name: uiprogrammakingpanel_prefab
+      Dependencies: {}
+    Info_3:
+      Name: uiprogrameditpanel_prefab
+      Dependencies:
+        Dependency_0: preview_rendertexture
+    Info_4:
+      Name: uicreatescenepanel_prefab
+      Dependencies: {}
+    Info_5:
+      Name: uicreateprogrampanel_prefab
+      Dependencies: {}
+    Info_6:
+      Name: preview_rendertexture
+      Dependencies: {}
+    Info_7:
+      Name: panoramaplayer_prefab
+      Dependencies: {}

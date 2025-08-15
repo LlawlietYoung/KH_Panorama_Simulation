@@ -1,0 +1,116 @@
+ManifestFileVersion: 0
+CRC: 4269425617
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b739662069ed0ab4c7ad495f3d49c3c5
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: deae059fa80c207569ba1d85e6facf13
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b739662069ed0ab4c7ad495f3d49c3c5
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 82
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2fafe2cfe61f6974895a912c3755e8f1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3b05a64a5de3f8546bf586f42e37b979, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 638c870cac4da414fba921606d504407, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2a4db7a114972834c8e4117be1d82ba3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 50a29c88158de4e41a5f91e732fb31e6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3bde884f8c3ea614b8ddbd5fcdd579c0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1aa08ab6e0800fa44ae55d278d1423e3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0f17cdc186456a4469a139a104d2ca72, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0d51f3a7c41ab0346b49ae50d456bece, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.HttpHeaderData
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.KeyAuthData
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.MediaHints
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.MediaPath
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.MediaPlayer/OptionsAndroid
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.MediaPlayer/OptionsApple
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.MediaPlayer/OptionsWebGL
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.MediaPlayer/OptionsWindows
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.MediaPlayer/OptionsWindowsUWP
+- AssemblyName: AVProVideo.Runtime
+  ClassName: RenderHeads.Media.AVProVideo.MediaPlayerEvent
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.RectOffset
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.AnimationTriggers
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Button/ButtonClickedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ColorBlock
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.FontData
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Navigation
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ScrollRect/ScrollRectEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Scrollbar/ScrollEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.SpriteState
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Toggle/ToggleEvent
+Assets:
+- Assets/Art/UIPrefab/UIProgramMakingPanel.prefab
+Dependencies: []
